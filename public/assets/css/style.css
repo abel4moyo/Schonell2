@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.flash { padding: 10px; margin:10px 0; }
+.flash.error { background:#fdd; }
+.flash.success { background:#dfd; }
+nav a { margin-right: 10px; }
